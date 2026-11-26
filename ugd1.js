@@ -10,6 +10,7 @@ const autopilot = {
     }
 };
 
+
 const hiburan = {
     putarMusik(data) {
         console.log(`${this.nama} memutar musik ${data}.`);
